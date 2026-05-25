@@ -1,30 +1,30 @@
-# github-practice
 # GitHub Basics
 
 # Name
-amulya k s
+Rachana Pardeshi
 
-# What is GitHub?
-GitHub is a platform used to store, manage and share code using Git version control.
+# 1.What is GitHub?
+GitHub is a web-based platform used for storing, tracking, and collaborating on code projects using Git.
 
-# What is a repository?
-A repository is a storage space where project files and code are kept.
+# 2. What is a repository?
+A repository is a central place where all project files, code, and version history are stored.
 
-# What is a branch?
-A branch is a separate version of code used for making changes without affecting the main code.
+# 3.What is a branch?
+A branch is an independent copy of the code that allows developers to work on changes without affecting the main project.
 
-# What is a commit?
-A commit is saving changes with a message in Git.
+# 4.What is a commit?
+A commit is a saved snapshot of changes made in the project along with a descriptive message.
 
-# What is a Pull Request?
-A Pull Request is a request to merge code changes from one branch to another.
+# 5.What is a Pull Request?
+A Pull Request is a request to review and merge changes from one branch into another branch.
 
-# Why should we not push passwords/secrets?
-Passwords and secrets should not be pushed because they can expose sensitive information and create security risks.
+# 6.Why should we not push passwords/secrets?
+Passwords, API keys, and secrets should not be pushed to GitHub because they can expose sensitive information and create security vulnerabilities.
 
-# What checks should be done before raising a PR?
-- Code should work properly
-- Tests should pass
-- No secrets/passwords should be pushed
-- Code should be reviewed
-- Proper commit message should be added
+# 7.What checks should be done before raising a PR?
+- Ensure the code is working correctly
+- Verify that all tests are passing
+- Make sure no passwords or secrets are included
+- Review the code changes carefully
+- Use meaningful commit messages
+- Check for formatting or syntax errors
